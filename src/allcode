@@ -1,0 +1,19 @@
+import React,{usestate,useEffect, use} from 'react';
+
+function App(){
+  const {count, setCount} =React.useState(0);
+  useEffect(()=>{
+    console.log("Hello function is excuted");
+  },{count})
+  return (
+   <>
+  <center>
+    <h1>usertate hook discussion</h1>
+   <h1>{count}</h1>
+   <button onClick={() => setCount(count + 1)}>INCREMENT</button>
+    <button onClick={() => setCount(count - 1)}>DECREMENT</button>
+  </center>
+  </>
+  );
+}
+export default App;
